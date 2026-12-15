@@ -1,1 +1,242 @@
-
+{
+  "meta": {
+    "title": "Jyoti Choudhary | Assistant Professor, AI/ML Researcher",
+    "description": "Teaching, research and publications of Jyoti Choudhary, Assistant Professor specializing in Artificial Intelligence and Machine Learning.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#1e40af",
+    "accent": "#f59e0b",
+    "background": "light",
+    "font": "modern",
+    "layout": "classic",
+    "rounded": true,
+    "effect3d": "none",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Jyoti Choudhary",
+    "role": "Assistant Professor | AI/ML Researcher",
+    "institution": "G. H. Raisoni Skill Tech University",
+    "tagline": "I teach data structures and machine learning, and I help students turn ideas into working projects.",
+    "photo": "/profile.png",
+    "email": "jyotiichoudhary13@gmail.com",
+    "phone": "+91-8984870142",
+    "location": "Maharashtra, India",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jyoti-choudhary13/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Jyotii1302"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "Assistant Professor specializing in Artificial Intelligence and Machine Learning with expertise in NLP, Machine Learning,\nGenerative AI, LLMs, and RAG systems. Author of 5 IEEE-indexed publications with hands-on experience in AI application\ndevelopment, research, and undergraduate teaching. Passionate about AI-driven innovation, student mentoring, and bridging\nthe gap between academic learning and industry requirements.",
+      "items": []
+    },
+    {
+      "id": "skills",
+      "type": "tags",
+      "title": "Skills",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Languages: C, C++, Python",
+        "AI / ML: Machine Learning, Deep Learning, NLP, LLMs, RAG, Prompt Engineering, Generative AI",
+        "Libraries: Scikit-Learn, NLTK, TensorFlow, Keras, XGBoost, Hugging Face Transformers, Ollama, LangChain",
+        "Teaching: AI/ML Pedagogy, Curriculum Design, Question Paper Setting, QnSmarti Portal",
+        "Soft Skills: Academic Mentoring, Research Collaboration, Detail Oriented, Communication"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Assistant Professor",
+          "subtitle": "G. H. Raisoni Skill Tech University (GHRSTU), Maharashtra",
+          "period": "November 2026 – Present",
+          "description": "Teaching undergraduate engineering students and handling courses in Natural Language Processing (NLP) and Cloud Computing. Coordinating with faculty members to facilitate smooth academic operations and timely execution of departmental activities. Contributing to academic planning, departmental coordination, and institutional responsibilities."
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "Parul University (NAAC A++ Accredited), Vadodara, Gujarat — Dept. of CSE (AI & ML)",
+          "period": "August 2025 – October 2026",
+          "description": "Teaching undergraduate courses: Natural Language Processing, Object Oriented Programming (C++), C Programming. Managed academic scheduling operations including timetable preparation, faculty load and service hour calculation, and subject & resource allocation in the CSE (AI & ML) department as Time Table Coordinator. Experienced in QnSmarti Portal: question paper setting, question bank preparation, paper generation, and examination workflow management. Mentored final-year engineering students for capstone projects in AI/ML and NLP. Participated in admission counselling, student outreach, and academic booklet preparation for departmental activities."
+        }
+      ]
+    },
+    {
+      "id": "awards",
+      "type": "timeline",
+      "title": "Awards and Achievements",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Academic Excellence Award",
+          "subtitle": "Parul University (NAAC A++ Accredited), Vadodara, Gujarat",
+          "period": "September 2026",
+          "description": "Received the ARC award for Academic Excellence in recognition of outstanding academic contribution, teaching performance, and commitment to institutional excellence."
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "type": "cards",
+      "title": "Projects",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "CareerMind – AI Career Guidance Platform",
+          "description": "Built an AI-powered career guidance application using Gemini API and Claude API, enabling users to receive personalized career path recommendations through intelligent conversational AI. Designed structured system prompts to guide LLM behaviour — defining role, tone, context boundaries, and response format — ensuring consistent, accurate, and context-aware career advice.",
+          "link": "https://github.com/profjyotiichoudhary-gif/CareerMind",
+          "tags": [
+            "Generative AI",
+            "Multi-turn Dialogue",
+            "System Prompting"
+          ]
+        },
+        {
+          "title": "FemWell – AI-Powered Women’s Health Platform",
+          "description": "Developed a robust XGBoost classification model for early detection of Polycystic Ovary Syndrome (PCOS). Designed and implemented FemBot, an NLP-driven chatbot to promote menstrual health awareness and support. Integrated both models into a unified platform named FemWell; published in the IEEE conference ESCI 2025.",
+          "link": "",
+          "tags": [
+            "Machine Learning",
+            "NLP"
+          ]
+        },
+        {
+          "title": "Child Depression Detection System",
+          "description": "Developed a child depression detection model using Support Vector Machine (SVM) with linear kernel. Achieved 95.6% accuracy, showcasing effectiveness in identifying potential cases of depression; published at IEEE INCOFT 2023.",
+          "link": "",
+          "tags": [
+            "Machine Learning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Research Publications",
+      "visible": true,
+      "body": "Google Scholar — h-index: 4 | Total Citations: 26",
+      "items": [
+        {
+          "title": "K-Means Clustering Framework for Targeted Marketing Interventions in Retail Customer Data",
+          "subtitle": "International Conference on Electrical, Communication, and Computing Technologies (iCONECCT), IEEE",
+          "year": "2025",
+          "link": "https://doi.org/10.1109/iCONECCT67014.2025.11470181"
+        },
+        {
+          "title": "Integrating Machine Learning for PCOS Detection and femBot: A Novel NLP-Based Menstrual Health Chatbot for Women’s Health Support",
+          "subtitle": "International Conference on Emerging Smart Computing and Informatics (ESCI), IEEE",
+          "year": "2025",
+          "link": "https://doi.org/10.1109/ESCI63694.2025.10988237"
+        },
+        {
+          "title": "Advances in AI for Women’s Healthcare: A Review of Deep Learning and NLP Approaches",
+          "subtitle": "3rd International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT), IEEE",
+          "year": "2025",
+          "link": "https://doi.org/10.1109/IDCIOT64235.2025.10915173"
+        },
+        {
+          "title": "A Fuzzy Inference System for Sustainable Outfit Recommendations in the Fashion Industry",
+          "subtitle": "4th International Conference on Innovative Practices in Technology and Management (ICIPTM), IEEE",
+          "year": "2024",
+          "link": "https://doi.org/10.1109/ICIPTM59628.2024.10563320"
+        },
+        {
+          "title": "Federated Deep Learning for Healthcare: A Practical Guide with Challenges and Opportunities",
+          "subtitle": "CRC Press (Taylor & Francis Group), 1st Ed.",
+          "year": "2024",
+          "link": "https://doi.org/10.1201/9781032694870"
+        },
+        {
+          "title": "Machine Learning for Early Detection of Child Depression: A Data-Driven Approach",
+          "subtitle": "2nd International Conference on Futuristic Technologies (INCOFT), IEEE",
+          "year": "2023",
+          "link": "https://doi.org/10.1109/INCOFT60753.2023.10425378"
+        }
+      ]
+    },
+    {
+      "id": "certifications",
+      "type": "list",
+      "title": "Certifications",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "IBM Generative AI Engineering Professional Certificate",
+          "subtitle": "IBM via Coursera — 13-course specialization",
+          "year": "Apr 2026",
+          "link": ""
+        },
+        {
+          "title": "Natural Language Processing Specialization",
+          "subtitle": "Coursera (DeepLearning.AI)",
+          "year": "Apr 2023",
+          "link": ""
+        },
+        {
+          "title": "Unsupervised Learning, Recommenders, Reinforcement Learning",
+          "subtitle": "Coursera",
+          "year": "Nov 2023",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Integrated B.Tech – M.Tech, Computer Science and Engineering",
+          "subtitle": "Lovely Professional University, Punjab, India | CGPA: 7.87",
+          "period": "2020 – 2025",
+          "description": ""
+        },
+        {
+          "title": "Senior Secondary",
+          "subtitle": "D.A.V. Public School, Brajrajnagar, Odisha | Percentage: 78%",
+          "period": "2018 – 2020",
+          "description": ""
+        },
+        {
+          "title": "Secondary",
+          "subtitle": "D.A.V. Public School, Brajrajnagar, Odisha | Percentage: 80.2%",
+          "period": "2017 – 2018",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}
